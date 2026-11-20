@@ -554,6 +554,7 @@
     #waybar
     #starship
     git
+    gh
     jujutsu # istedenfor git - kanskje
     wl-mirror
     # chromium # add this again

@@ -104,7 +104,7 @@
 
         # Git
         ga = "git add -A";
-        gm = "git commit -m";      
+        gm = "git commit -S -m";      
     };
   };
 
