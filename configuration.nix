@@ -399,8 +399,22 @@
     };
   };
 
+  #Yubico innlogging
+  security.pam.u2f= {
+    enable = true;
+    cue = true;
+  };
+
+  services.udev.packages = [ pkgs.yubikey-personalization ];
+
+  security.pam.services.hyprlock.u2fAuth = true;
+  security.pam.services.greetd.u2fAuth = true;
+  security.pam.services.login.u2fAuth = true;
+
+
+
   # trenger denne for at waylock skal kunne unlocke
-  security.pam.services.waylock = { };
+  # security.pam.services.waylock = { };
 
   # Some Hyprland stuff
   #hardware.opengl.enable = true;
@@ -511,6 +525,11 @@
   # List packages installed in system profile. To search, run:
   # $ nix search wget
   environment.systemPackages = with pkgs; [
+    # Yubico innlogging
+    pam_u2f
+    yubico-pam
+    yubikey-manager
+    
     #add thunar plugins:
     thunar-archive-plugin
     thunar-volman
