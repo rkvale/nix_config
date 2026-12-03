@@ -402,7 +402,7 @@
   #Yubico innlogging
   security.pam.u2f= {
     enable = true;
-    cue = true;
+    settings.cue = true;
   };
 
   services.udev.packages = [ pkgs.yubikey-personalization ];
