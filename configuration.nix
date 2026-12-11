@@ -273,7 +273,7 @@
   # Configure console keymap
   console.keyMap = "no";
 
-  nixpkgs.config.allowUnfree = true;
+  # nixpkgs.config.allowUnfree = true;
 
   nixpkgs.config.allowUnfreePredicate = pkg:
   builtins.elem (lib.getName pkg) [
@@ -596,7 +596,7 @@
     dust
     xwayland-satellite
     tarsnap
-    teams
+    teams-for-linux
   ];
 
   # Define a user account. Don't forget to set a password with ‘passwd’.
